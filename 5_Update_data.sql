@@ -1,0 +1,1 @@
+UPDATE Cliente SET nome = 'Felipe T.' WHERE id_cliente = 1;
